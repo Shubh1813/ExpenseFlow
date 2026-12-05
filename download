@@ -1,0 +1,29 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.sql.dump
+*.dump
+*.backup
+config.local.js
+
+# Private deployment and internal documents
+setup/
+private/
+*.docx
+*.zip
+
+# Local tooling and OS files
+node_modules/
+.netlify/
+.supabase/
+supabase/.temp/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

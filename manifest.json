@@ -1,0 +1,19 @@
+{
+  "name": "ExpenseFlow",
+  "short_name": "ExpenseFlow",
+  "description": "Personal expense tracking with PG Mode and a card recharge assistant.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#070b12",
+  "theme_color": "#070b12",
+  "icons": [
+    {
+      "src": "expenseflow-free-logo-reference.png",
+      "sizes": "1320x1320",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
